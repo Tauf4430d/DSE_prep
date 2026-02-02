@@ -31,6 +31,7 @@ public class EditDistance {
           int del = dp[i-1][j];
           int replace = dp[i-1][j-1];
           // The + 1 signifies that an operation has done on this level.
+          // + 1 signifies that we chose the minimal operation from the three.
           dp[i][j] = Math.min(Math.min(add, replace), del) + 1;
         }
       }

@@ -35,7 +35,7 @@ int main() {
     printf("Not same");
   }
 }
-//Output => Not same. p and &arr r same but &p has the address of the pointer variable and not the address of first element of arr.
+//Output => Not same. p and &arr are same but &p has the address of the pointer variable and not the address of first element of arr.
 
 //Question 14
 int main() {

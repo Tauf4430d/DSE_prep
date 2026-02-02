@@ -51,7 +51,7 @@ public class KnapSack {
       for(int j=1; j<W+1; j++) {
         //valid case
         if(j >= wt[i-1]) {
-          int included = val[i-1] + dp[i-1][j-wt[i-1]];
+          int included = val[i-1] + dp[i][j-wt[i-1]];
           int excluded = dp[i-1][j];
 
           dp[i][j] = Math.max(included, excluded);
@@ -67,7 +67,8 @@ public class KnapSack {
     int val[] = {15, 14, 10, 45, 30};
     int wt[] = {2, 5, 1, 3, 4};
     int W = 7;
-    // int[][] arr = new int[wt.length+1][W+1];
+     int[][] arr = new int[wt.length+1][W+1];
+    System.out.println(recursion(val, wt, W, wt.length));
     System.out.println(tabulation(val, wt, W));
   }
 }

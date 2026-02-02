@@ -34,7 +34,7 @@ int main() {
 
 //Question 4
 int main() {
-  static int i = 5;//cuz it will be stored in memory and does get intialised every time on recursion.
+  static int i = 5;//cuz it will be stored in memory and doesn't get intialised every time on recursion.
   if(--i){
     main();
     printf("%d", i);
@@ -63,7 +63,7 @@ int main() {
   printf("%d /*test*/\n", third);
   return 0;
 }
-//Output => 110 /*code*/
+//Output => 110 /*test*/
 
 //Bonus
 int main() {

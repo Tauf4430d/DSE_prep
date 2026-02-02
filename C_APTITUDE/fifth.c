@@ -87,7 +87,7 @@ void main() {
   i = fmod(k,j);
   printf("%d", i);
 }
-//Output => 1. we need to the math header file
+//Output => 1. we need the math header file
 
 //Question 47
 void main() {
@@ -103,7 +103,7 @@ void main() {
   int arr[5] = {1,2,3,4,5};
   a = 5 * 4 + arr[b++] - (9 / b);
 }
-//Output => 18. arr[1] => 1. 9/2 => 4. 5 * 4 => 20 => 22 - 4 => 18
+//Output => 18. arr[1] => 2. 9/2 => 4. 5 * 4 => 20 => 22 - 4 => 18
 
 //Question 48
 void main() {

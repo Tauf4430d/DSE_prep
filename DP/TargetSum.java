@@ -11,7 +11,7 @@ public class TargetSum {
 
     //For 0 items, it doesn't matter what is target sum cuz we can never achieve
     //the target sum as we don't have any items.
-    //Why (j=1)?? cuz 0,0 is true ==> i.e for 0 items there is a one way to get target sum zero.
+    //Why (j=1)?? cuz 0,0 is true ==> i.e. for 0 items there is a one way to get target sum zero.
     for(int j=1; j<=target; j++) {
       dp[0][j] = false;
     } 
@@ -24,15 +24,15 @@ public class TargetSum {
           dp[i][j] = true;
         }
         //both valid and invalid exclude
-        //why not seperate the valid and invalid cases like we did in 0-1 knapsack??
-        //cuz we need value for every cell, here we already initialised the array with false,
+        //why not separate the valid and invalid cases like we did in 0-1 knapsack??
+        //cuz there we need value for every cell, here we already initialized the array with false,
         //so the false case doesn't need to be handled and both valid and invalid exclude are handled together.
         else if(dp[i-1][j] == true) {
           dp[i][j] = true;
         }
       }
     }
-    print(dp);
+//    print(dp);
     return dp[n][target];
   }
   public static void print(boolean[][] dp) {
